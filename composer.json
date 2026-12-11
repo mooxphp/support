@@ -1,14 +1,6 @@
 {
-    "name": "moox/skeleton",
-    "description": "This template is used for generating Laravel packages, all Moox packages are built with this template.",
-    "keywords": [
-        "Moox",
-        "Laravel",
-        "Filament",
-        "Moox package",
-        "Laravel package"
-    ],
-    "homepage": "https://moox.org/docs/skeleton",
+    "name": "moox/support",
+    "description": "Shared model and form traits.",
     "license": "MIT",
     "authors": [
         {
@@ -18,26 +10,43 @@
         }
     ],
     "require": {
-        "moox/core": "5.0.12"
+        "filament/forms": "^5.0",
+        "filament/schemas": "^5.0",
+        "filament/tables": "^5.0",
+        "illuminate/database": "^13.0",
+        "illuminate/support": "^13.0",
+        "moox/core": "5.2.0",
+        "astrotomic/laravel-translatable": "^11.17"
     },
     "autoload": {
         "psr-4": {
-            "Moox\\Skeleton\\": "src"
+            "Moox\\Support\\": "src/"
         }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Moox\\Support\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "pest",
+        "test:coverage": "pest --coverage"
     },
     "extra": {
         "laravel": {
             "providers": [
-                "Moox\\Skeleton\\SkeletonServiceProvider"
+                "Moox\\Support\\SupportServiceProvider"
             ]
         },
         "moox": {
             "stability": "stable"
         }
     },
+    "minimum-stability": "stable",
     "prefer-stable": true,
     "require-dev": {
-        "moox/devtools": "5.0.12"
+        "orchestra/testbench": "^11.3",
+        "pestphp/pest": "^5.3"
     },
     "config": {
         "allow-plugins": {
