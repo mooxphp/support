@@ -15,7 +15,7 @@
         "filament/tables": "^5.0",
         "illuminate/database": "^13.0",
         "illuminate/support": "^13.0",
-        "moox/core": "5.3.2",
+        "moox/core": "5.3.3",
         "astrotomic/laravel-translatable": "^11.17"
     },
     "autoload": {
